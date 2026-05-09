@@ -167,13 +167,6 @@ Ouvrir dans le navigateur : **http://localhost:7860**
 - Génération de fiches PDF téléchargeables
 - Support arabe pour les agriculteurs maghrébins
 
----
-
-## 👥 Équipe
-
-- Chorfi Wiem
-- Harbaoui Ghofrane
-- Said Khadija
 
 ---
 
