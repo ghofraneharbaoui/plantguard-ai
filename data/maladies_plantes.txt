@@ -1,0 +1,210 @@
+===== FICHE MALADIE 1 : MILDIOU DE LA TOMATE (Phytophthora infestans) =====
+
+DESCRIPTION GÉNÉRALE
+Le mildiou de la tomate est causé par l'oomycète Phytophthora infestans. C'est l'une des maladies les plus dévastatrices de la tomate, pouvant détruire une récolte entière en quelques jours dans des conditions favorables.
+
+SYMPTÔMES
+- Feuilles : taches brun verdâtre à contours irréguliers, qui brunissent et sèchent rapidement. Sur la face inférieure, duvet blanc caractéristique (sporulation).
+- Tiges : taches brunes à noirâtres allongées. Nécrose pouvant provoquer la cassure de la tige.
+- Fruits : taches brunes fermes, non molles, couvrant une grande partie du fruit. L'intérieur reste ferme (contrairement à la pourriture grise).
+- Conditions favorables : temps humide, températures entre 10 et 25°C, longues périodes de rosée ou de pluie.
+
+TRAITEMENTS RECOMMANDÉS
+Traitement curatif :
+- Métalaxyl + Mancozèbe (ex: Ridomil Gold MZ) : 2,5 kg/ha, dès les premiers symptômes.
+- Cymoxanil + Mancozèbe (ex: Curzate M) : 2 kg/ha, tous les 7 jours en conditions favorables.
+- Fluopicolide + Propamocarb (ex: Infinito) : 1,6 L/ha, alternance recommandée pour éviter les résistances.
+
+Traitement préventif biologique :
+- Bouillie bordelaise (cuivre) : 3-4 g/L d'eau, application tous les 8-10 jours. Respecter le délai avant récolte de 3 jours.
+- Trichoderma harzianum : biopesticide renforçant la résistance naturelle de la plante.
+
+CALENDRIER D'APPLICATION
+- Commencer les traitements préventifs dès la plantation.
+- Alterner les matières actives pour prévenir les résistances.
+- Traiter après chaque pluie ou forte rosée.
+- Ne pas traiter en pleine chaleur (>28°C) ni en plein soleil.
+
+PRÉCAUTIONS DE SÉCURITÉ
+- Porter des gants, lunettes et masque lors de l'application.
+- Respecter les délais avant récolte indiqués sur l'emballage.
+- Ne pas traiter en présence de vent.
+- Stocker les produits hors de portée des enfants.
+
+IMPACT SUR LE RENDEMENT
+Sans traitement, pertes pouvant atteindre 70-100% de la récolte. Avec traitement précoce, les pertes restent inférieures à 10%.
+
+SOURCE : INRAE - Phytopathologie, Guide phytosanitaire de la tomate, édition 2024.
+
+===== FICHE MALADIE 2 : OÏDIUM DE LA VIGNE (Erysiphe necator) =====
+
+DESCRIPTION GÉNÉRALE
+L'oïdium de la vigne, causé par le champignon Erysiphe necator (forme asexuée : Uncinula necator), est une maladie cryptogamique majeure. Elle se développe sans eau libre, contrairement au mildiou.
+
+SYMPTÔMES
+- Feuilles : taches décolorées couvertes d'un feutrage blanc grisâtre (poudre blanche caractéristique). Chlorose sur la face supérieure.
+- Raisins : les baies se couvrent de feutrage blanc, puis éclatent, laissant les pépins apparents. Le goût est altéré.
+- Rameaux : taches brun foncé ou noires en flammes de bougie.
+- Conditions favorables : temps chaud et sec (20-27°C), forte hygrométrie nocturne. Pas besoin de pluie.
+
+TRAITEMENTS RECOMMANDÉS
+Traitement chimique :
+- Soufre mouillable : 3-6 kg/ha, traitement préventif très efficace. Appliquer tous les 10 jours.
+- Myclobutanil (ex: Systhane) : 0,25 kg/ha, curatif en début d'infection.
+- Tébuconazole (ex: Folicur) : 0,5 L/ha, pour infections établies. Alterner avec le soufre.
+
+Traitement biologique :
+- Bicarbonate de potassium (ex: Armicarb) : 4-6 kg/ha, efficace en préventif.
+- Huile de neem : 5-10 mL/L d'eau, renforce les défenses naturelles.
+
+CALENDRIER D'APPLICATION
+- Commencer les traitements au débourrement (stade 3-4 feuilles étalées).
+- Renouveler tous les 8-12 jours selon la pression parasitaire.
+- Arrêter les traitements soufrés quand les températures dépassent 35°C (risque de phytotoxicité).
+
+PRÉCAUTIONS
+- Ne pas appliquer le soufre par temps chaud (>30°C) : risque de brûlures.
+- Respecter un délai de 3 jours avant récolte pour le soufre.
+- Rotation des matières actives obligatoire pour éviter les résistances.
+
+IMPACT SUR LE RENDEMENT
+Pertes de 20 à 80% sans traitement selon la pression. Avec gestion appropriée, pertes inférieures à 5%.
+
+SOURCE : Institut Français de la Vigne et du Vin (IFV), EPPO Global Database, 2024.
+
+===== FICHE MALADIE 3 : FUSARIOSE DU BLÉ (Fusarium graminearum) =====
+
+DESCRIPTION GÉNÉRALE
+La fusariose des épis de blé (ou "scab") est causée principalement par Fusarium graminearum. Elle provoque des pertes de rendement et une contamination par des mycotoxines (déoxynivalénol - DON) dangereuses pour la santé humaine et animale.
+
+SYMPTÔMES
+- Épis : blanchiment prématuré de tout ou partie des épillets. Présence de sporodoches orange-saumonés sur les glumes.
+- Grains : grains ridés, légers, roses ou brunâtres (grains "fusariés"). 
+- Tiges : nécrose brunâtre à la base.
+- Conditions favorables : temps chaud et humide durant la floraison (20-25°C + pluies fréquentes).
+
+TRAITEMENTS RECOMMANDÉS
+Traitement fongicide à la floraison (stade critique) :
+- Tébuconazole (ex: Folicur) : 0,75 L/ha, à appliquer entre l'épiaison et la floraison complète.
+- Metconazole (ex: Caramba) : 1,25 L/ha, bonne efficacité anti-fusariose.
+- Prothioconazole + Tébuconazole (ex: Prosaro) : 1 L/ha, combinaison très efficace.
+
+Lutte agronomique (complémentaire) :
+- Rotation des cultures (éviter blé sur blé).
+- Enfouissement des résidus de culture.
+- Choix de variétés tolérantes.
+- Éviter le semis précoce en zones à risque.
+
+CALENDRIER D'APPLICATION
+- Traitement unique à la floraison (stade 65 de l'échelle BBCH).
+- Ne pas retarder : l'efficacité chute drastiquement après ce stade.
+
+PRÉCAUTIONS
+- Le non-respect des doses augmente le risque de résistances.
+- Contrôler les mycotoxines (DON) à la récolte : limite réglementaire 1,25 mg/kg pour le blé tendre.
+- EPI complet obligatoire lors de l'application.
+
+IMPACT SUR LE RENDEMENT
+Pertes de 5 à 50% selon la pression. Contamination des grains en mycotoxines est le risque le plus grave.
+
+SOURCE : Arvalis - Institut du végétal, INRAE, 2024.
+
+===== FICHE MALADIE 4 : POURRITURE GRISE (Botrytis cinerea) =====
+
+DESCRIPTION GÉNÉRALE
+Botrytis cinerea est un champignon nécrotrophique ubiquiste qui s'attaque à plus de 200 espèces végétales. C'est une maladie majeure en cultures sous abri et en fruits rouges.
+
+SYMPTÔMES
+- Fruits : pourriture molle brune recouverte d'un duvet gris caractéristique (conidies).
+- Feuilles et tiges : taches brun-beige avec sporulation grise en conditions humides.
+- Fleurs : dessèchement et chute prématurée.
+- Conditions favorables : humidité élevée (>90%), températures de 15-20°C, blessures sur les plantes.
+
+PLANTES TOUCHÉES
+Tomates, fraises, raisins, laitues, poivrons, concombres, roses, framboisiers.
+
+TRAITEMENTS RECOMMANDÉS
+Chimique :
+- Iprodione (ex: Rovral) : 1,5 kg/ha, curatif.
+- Fenhexamide (ex: Teldor) : 1 kg/ha, spécifique Botrytis, préventif et curatif.
+- Boscalid + Pyraclostrobine (ex: Signum) : 1,8 kg/ha.
+
+Biologique :
+- Bacillus subtilis (ex: Serenade) : 4 L/ha, application préventive.
+- Trichoderma asperellum : biopesticide concurrent de Botrytis.
+- Huiles essentielles de thym ou de girofle : usage en agriculture biologique.
+
+MESURES CULTURALES
+- Bien ventiler les serres et tunnels.
+- Éviter les blessures sur les plantes.
+- Éliminer les organes malades immédiatement.
+- Ne pas irriguer le soir (laisser sécher le feuillage la nuit).
+- Espacement suffisant entre les plants.
+
+IMPACT SUR LE RENDEMENT
+Pertes pouvant atteindre 30-50% dans les cultures sous abri non gérées.
+
+SOURCE : INRAE, Centre Technique Interprofessionnel des Fruits et Légumes (CTIFL), 2024.
+
+===== FICHE MALADIE 5 : ALTERNARIOSE DE LA POMME DE TERRE (Alternaria solani) =====
+
+DESCRIPTION GÉNÉRALE
+L'alternariose ou "brûlure précoce" de la pomme de terre est causée par Alternaria solani. Elle affecte principalement le feuillage et peut réduire significativement la photosynthèse et donc le rendement en tubercules.
+
+SYMPTÔMES
+- Feuilles : taches brunes à noires de forme anguleuse, entourées d'un halo jaune chlorotique. Les taches présentent souvent des anneaux concentriques caractéristiques ("œil de bœuf").
+- Tiges : lésions allongées brun foncé.
+- Tubercules : taches déprimées brunes à sèches en surface.
+- Conditions favorables : stress hydrique, canicule alternant avec pluies, plants âgés ou carencés.
+
+TRAITEMENTS RECOMMANDÉS
+Chimique :
+- Mancozèbe (ex: Dithane) : 2 kg/ha, préventif large spectre.
+- Difénoconazole (ex: Score) : 0,4 L/ha, curatif efficace.
+- Azoxystrobine + Difénoconazole (ex: Amistar Top) : 1 L/ha, combinaison systémique.
+
+Biologique :
+- Bouillie bordelaise : 4 g/L, en prévention.
+- Copper oxychloride : 3 g/L, préventif.
+
+AGRONOMIE
+- Rotation sur 3-4 ans minimum.
+- Fertilisation azotée équilibrée (excès favorise la maladie).
+- Irrigation régulière pour éviter les stress hydriques.
+- Destruction des repousses et débris de culture.
+
+IMPACT SUR LE RENDEMENT
+Réduction de 10 à 40% du rendement en tubercules selon la sévérité et la précocité de l'attaque.
+
+SOURCE : INRAE, FAO - Guide de protection des cultures, 2024.
+
+===== FICHE GÉNÉRALE : CONSEILS PRÉVENTIFS UNIVERSELS =====
+
+BONNE PRATIQUES PHYTOSANITAIRES GÉNÉRALES
+
+1. ROTATION DES CULTURES
+Ne jamais cultiver la même espèce deux années consécutives sur la même parcelle. Une rotation de 3-4 ans réduit l'inoculum de la plupart des pathogènes telluriques de plus de 70%.
+
+2. CHOIX VARIÉTAL
+Privilégier des variétés résistantes ou tolérantes aux maladies locales dominantes. Consulter les catalogues officiels (CTPS en France) pour les résistances certifiées.
+
+3. GESTION DE L'EAU
+- Irriguer tôt le matin pour que le feuillage sèche dans la journée.
+- Éviter les excès d'eau qui favorisent les agents fongiques et bactériens.
+- Préférer l'irrigation goutte-à-goutte à l'aspersion.
+
+4. HYGIÈNE DU MATÉRIEL
+Désinfecter outils, tuteurs, et substrats entre chaque cycle cultural. Utiliser de l'eau de Javel diluée (1%) ou du Virkon S.
+
+5. SURVEILLANCE ET ALERTES
+- Inspecter les cultures 2 fois par semaine.
+- Consulter les bulletins de santé du végétal (BSV) régionaux.
+- Retirer immédiatement les organes malades.
+
+6. PRODUITS PHYTOSANITAIRES
+- Toujours respecter les doses homologuées.
+- Alterner les matières actives (groupes FRAC différents).
+- Tenir un cahier de traitement.
+- Respecter les délais avant récolte (DAR).
+
+SOURCE : ANSES, INRAE, Chambre d'Agriculture, 2024.
